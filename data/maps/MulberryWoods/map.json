@@ -263,6 +263,20 @@
       "elevation": 0,
       "dest_map": "MAP_MULBERRY_TOWN",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE302",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE302",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [

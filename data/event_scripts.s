@@ -1189,3 +1189,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/MulberryTown_House2/scripts.inc"
 
 	.include "data/maps/MulberryTown_House3/scripts.inc"
+
+	.include "data/maps/Route302/scripts.inc"
+
+	.include "data/maps/RegionLayout/scripts.inc"

@@ -4490,6 +4490,26 @@
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/HoneydewTown_ProfHouse/border.bin",
       "blockdata_filepath": "data/layouts/HoneydewTown_ProfHouse/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE302",
+      "name": "Route302_Layout",
+      "width": 30,
+      "height": 46,
+      "primary_tileset": "gTileset_NewGeneral",
+      "secondary_tileset": "gTileset_Honeydew",
+      "border_filepath": "data/layouts/Route302/border.bin",
+      "blockdata_filepath": "data/layouts/Route302/map.bin"
+    },
+    {
+      "id": "LAYOUT_REGION_LAYOUT",
+      "name": "RegionLayout_Layout",
+      "width": 30,
+      "height": 30,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/RegionLayout/border.bin",
+      "blockdata_filepath": "data/layouts/RegionLayout/map.bin"
     }
   ]
 }
