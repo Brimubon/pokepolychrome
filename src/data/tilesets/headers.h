@@ -863,3 +863,14 @@ const struct Tileset gTileset_NewPokemonCenter =
     .metatileAttributes = gMetatileAttributes_NewPokemonCenter,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_HoneydewNew =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_PorytilesManaged_HoneydewNew,
+    .palettes = gTilesetPalettes_PorytilesManaged_HoneydewNew,
+    .metatiles = gMetatiles_PorytilesManaged_HoneydewNew,
+    .metatileAttributes = gMetatileAttributes_PorytilesManaged_HoneydewNew,
+    .callback = NULL,
+};

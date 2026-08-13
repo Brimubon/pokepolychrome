@@ -255,9 +255,9 @@ static const u8 sDoorAnimPalettes_BattleTentInterior[] = {9, 9, 9, 9, 9, 9, 9, 9
 static const u8 sDoorAnimPalettes_TrainerHillLobbyElevator[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_TrainerHillRoofElevator[] = {9, 9, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_NewPokeCenter[] = {1, 1, 1, 1, 1, 1, 1, 1};
-static const u8 sDoorAnimPalettes_HawthsLab[] = {6, 6, 6, 6, 6, 6, 6, 6};
-static const u8 sDoorAnimPalettes_Honeydew[] = {6, 6, 6, 6, 6, 6, 6, 6};
-static const u8 sDoorAnimPalettes_Mulberry[] = {12, 12, 12, 12, 12, 12, 12, 12};
+static const u8 sDoorAnimPalettes_HawthsLab[] = {8, 8, 8, 8, 8, 8, 8, 8};
+static const u8 sDoorAnimPalettes_Honeydew[] = {8, 8, 8, 8, 8, 8, 8, 8};
+static const u8 sDoorAnimPalettes_Mulberry[] = {9, 9, 9, 9, 9, 9, 9, 9};
 
 static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 {
@@ -314,9 +314,9 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
     {METATILE_TrainerHill_Door_Elevator_Lobby,              DOOR_SOUND_SLIDING, DOOR_SIZE_1x2, sDoorAnimTiles_TrainerHillLobbyElevator, sDoorAnimPalettes_TrainerHillLobbyElevator},
     {METATILE_TrainerHill_Door_Elevator_Roof,               DOOR_SOUND_SLIDING, DOOR_SIZE_1x2, sDoorAnimTiles_TrainerHillRoofElevator, sDoorAnimPalettes_TrainerHillRoofElevator},
     {METATILE_NewGeneral_PlychrmePCDoor,                    DOOR_SOUND_SLIDING, DOOR_SIZE_1x1, sDoorAnimTiles_NewPokeCenter, sDoorAnimPalettes_NewPokeCenter},
-    {METATILE_Honeydew_PlychrmeHawthDoor,                   DOOR_SOUND_FRLG,  DOOR_SIZE_1x1, sDoorAnimTiles_HawthsLab, sDoorAnimPalettes_HawthsLab},
-    {METATILE_Honeydew_PlychrmeHoneydewDoor,                DOOR_SOUND_FRLG,  DOOR_SIZE_1x1, sDoorAnimTiles_Honeydew, sDoorAnimPalettes_Honeydew},
-    {METATILE_Honeydew_PlychrmeMulberryDoor,                DOOR_SOUND_FRLG,  DOOR_SIZE_1x1, sDoorAnimTiles_Mulberry, sDoorAnimPalettes_Mulberry},
+    {METATILE_HoneydewNew_PlychrmeHawthDoor,                DOOR_SOUND_FRLG,  DOOR_SIZE_1x1, sDoorAnimTiles_HawthsLab, sDoorAnimPalettes_HawthsLab},
+    {METATILE_HoneydewNew_PlychrmeHoneydewDoor,             DOOR_SOUND_FRLG,  DOOR_SIZE_1x1, sDoorAnimTiles_Honeydew, sDoorAnimPalettes_Honeydew},
+    {METATILE_HoneydewNew_PlychrmeMulberryDoor,             DOOR_SOUND_FRLG,  DOOR_SIZE_1x1, sDoorAnimTiles_Mulberry, sDoorAnimPalettes_Mulberry},
     {},
 };
 

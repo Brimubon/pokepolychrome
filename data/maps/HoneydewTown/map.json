@@ -139,7 +139,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MARILL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MANTYKE)",
       "x": 23,
       "y": 8,
       "elevation": 0,
@@ -152,7 +152,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(BOUNSWEET)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(BONSLY)",
       "x": 15,
       "y": 6,
       "elevation": 0,
@@ -178,11 +178,11 @@
       "flag": "FLAG_TEMP_7"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(LITLEO)",
-      "x": 29,
-      "y": 10,
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(BUDEW)",
+      "x": 30,
+      "y": 9,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_LEFT",
       "movement_range_x": 2,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
