@@ -1738,7 +1738,7 @@ MulberryWoods_EventScript_NormalGirlText::
 # 675 "data/maps/MulberryWoods/scripts.pory"
 	.string "Hm? Oh no, I'm not a trainer.\p"
 	.string "But there are quite a few of them\n"
-	.string "between here and Almond City, so you\l"
+	.string "between here and Acadia City, so you\l"
 	.string "should make sure you're stocked up on\l"
 	.string "supplies.$"
 
@@ -1752,7 +1752,7 @@ MulberryWoods_EventScript_PressBSignText::
 MulberryWoods_EventScript_ExitSignText::
 # 692 "data/maps/MulberryWoods/scripts.pory"
 	.string "Leaving Mulberry Woods\n"
-	.string "Almond City Ahead$"
+	.string "Acadia City Ahead$"
 
 MulberryWoods_EventScript_GoOtherWayText::
 # 697 "data/maps/MulberryWoods/scripts.pory"

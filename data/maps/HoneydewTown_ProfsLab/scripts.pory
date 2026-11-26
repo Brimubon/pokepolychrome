@@ -415,7 +415,7 @@ text HoneydewTown_ProfsLab_EventScript_HawthAfterGruntScarlett3 {
     take on the League Challenge.
     
     Speaking of which, your first stop will
-    be the Pok\emon Gym in Almond City.
+    be the Pok\emon Gym in Acadia City.
     
     That reminds me, I need to get back
     to surveying the Pok\emon on Route 304.
@@ -433,14 +433,14 @@ text HoneydewTown_ProfsLab_EventScript_HawthAfterGrunt5 {
     you're on your way to becoming a
     truly exceptional Pok\emon trainer.
 
-    Almond City is just past Mulberry Woods,
+    Acadia City is just past Mulberry Woods,
     so it shouldn't be difficult to reach.
 
     That being said, if you find yourself
     getting lost, I have a spare Town Map
     at my house that you can use.
 
-    Almond City's Pok\emon Gym is located
+    Acadia City's Pok\emon Gym is located
     within its Trainer School, so I suggest
     you take a look at some of the classes
     they offer as well.
@@ -541,8 +541,8 @@ text HoneydewTown_ProfsLab_EventScript_HawthRegText1 {
 }
 
 text HoneydewTown_ProfsLab_EventScript_HawthRegText2 {
-    "The cloest Pok\emon Gym from here is
-     the one in Almond City.
+    "The closest Pok\emon Gym from here is
+     the one in Acadia City.
      
      I wish you good luck in your travels!"
 }

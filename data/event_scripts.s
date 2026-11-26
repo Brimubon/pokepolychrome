@@ -1193,3 +1193,5 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/Route302/scripts.inc"
 
 	.include "data/maps/RegionLayout/scripts.inc"
+
+	.include "data/maps/AcadiaCity/scripts.inc"

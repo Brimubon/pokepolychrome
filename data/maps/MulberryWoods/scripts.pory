@@ -676,7 +676,7 @@ text MulberryWoods_EventScript_NormalGirlText {
     "Hm? Oh no, I'm not a trainer.
      
      But there are quite a few of them
-     between here and Almond City, so you
+     between here and Acadia City, so you
      should make sure you're stocked up on
      supplies."
 }
@@ -691,7 +691,7 @@ text MulberryWoods_EventScript_PressBSignText {
 
 text MulberryWoods_EventScript_ExitSignText {
     "Leaving Mulberry Woods
-     Almond City Ahead"
+     Acadia City Ahead"
 }
 
 text MulberryWoods_EventScript_GoOtherWayText {

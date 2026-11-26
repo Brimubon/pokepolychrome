@@ -222,3 +222,6 @@ const u16 gMetatileAttributes_PorytilesManaged_NewGeneral[] = INCBIN_U16("data/t
 
 const u16 gMetatiles_PorytilesManaged_HoneydewNew[] = INCBIN_U16("data/tilesets/secondary/honeydew_new/porytiles_bin/metatiles.bin");
 const u16 gMetatileAttributes_PorytilesManaged_HoneydewNew[] = INCBIN_U16("data/tilesets/secondary/honeydew_new/porytiles_bin/metatile_attributes.bin");
+
+const u16 gMetatiles_PorytilesManaged_Acadia[] = INCBIN_U16("data/tilesets/secondary/acadia/porytiles_bin/metatiles.bin");
+const u16 gMetatileAttributes_PorytilesManaged_Acadia[] = INCBIN_U16("data/tilesets/secondary/acadia/porytiles_bin/metatile_attributes.bin");

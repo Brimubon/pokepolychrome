@@ -874,3 +874,14 @@ const struct Tileset gTileset_HoneydewNew =
     .metatileAttributes = gMetatileAttributes_PorytilesManaged_HoneydewNew,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Acadia =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_PorytilesManaged_Acadia,
+    .palettes = gTilesetPalettes_PorytilesManaged_Acadia,
+    .metatiles = gMetatiles_PorytilesManaged_Acadia,
+    .metatileAttributes = gMetatileAttributes_PorytilesManaged_Acadia,
+    .callback = NULL,
+};

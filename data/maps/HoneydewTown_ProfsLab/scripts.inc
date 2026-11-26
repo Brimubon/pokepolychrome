@@ -922,7 +922,7 @@ HoneydewTown_ProfsLab_EventScript_HawthAfterGruntScarlett3::
 	.string "different Pokémon if you want to\l"
 	.string "take on the League Challenge.\p"
 	.string "Speaking of which, your first stop will\n"
-	.string "be the Pokémon Gym in Almond City.\p"
+	.string "be the Pokémon Gym in Acadia City.\p"
 	.string "That reminds me, I need to get back\n"
 	.string "to surveying the Pokémon on Route 304.\p"
 	.string "Good luck, {PLAYER}!\n"
@@ -936,12 +936,12 @@ HoneydewTown_ProfsLab_EventScript_HawthAfterGrunt5::
 	.string "And as for you, {PLAYER}, I believe\n"
 	.string "you're on your way to becoming a\l"
 	.string "truly exceptional Pokémon trainer.\p"
-	.string "Almond City is just past Mulberry Woods,\n"
+	.string "Acadia City is just past Mulberry Woods,\n"
 	.string "so it shouldn't be difficult to reach.\p"
 	.string "That being said, if you find yourself\n"
 	.string "getting lost, I have a spare Town Map\l"
 	.string "at my house that you can use.\p"
-	.string "Almond City's Pokémon Gym is located\n"
+	.string "Acadia City's Pokémon Gym is located\n"
 	.string "within its Trainer School, so I suggest\l"
 	.string "you take a look at some of the classes\l"
 	.string "they offer as well.\p"
@@ -1025,8 +1025,8 @@ HoneydewTown_ProfsLab_EventScript_HawthRegText1::
 
 HoneydewTown_ProfsLab_EventScript_HawthRegText2::
 # 543 "data/maps/HoneydewTown_ProfsLab/scripts.pory"
-	.string "The cloest Pokémon Gym from here is\n"
-	.string "the one in Almond City.\p"
+	.string "The closest Pokémon Gym from here is\n"
+	.string "the one in Acadia City.\p"
 	.string "I wish you good luck in your travels!$"
 
 HoneydewTown_ProfsLab_EventScript_HawthRegText3::
